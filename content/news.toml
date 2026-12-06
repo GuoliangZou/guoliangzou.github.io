@@ -1,4 +1,17 @@
 [[news]]
+date = "2026-12"
+content = "One paper is accepted by the 41st AAAI (CCF A), 2027."
+bold = ["One paper"]
+green = ["the 41st AAAI (CCF A)"]
+
+[[news]]
+date = "2026-11"
+content = "One paper is accepted by TIP (CCF A, 中科院 1区, TOP), 2026."
+bold = ["One paper"]
+green = ["TIP (CCF A, 中科院 1区, TOP)"]
+
+
+[[news]]
 date = "2026-07"
 content = "One paper is accepted by Pattern Recognition (中科院 1区, TOP), 2026."
 bold = ["One paper"]
