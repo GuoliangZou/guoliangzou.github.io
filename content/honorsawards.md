@@ -5,6 +5,7 @@
 
 ### — Selected Honors
 
+- **National Scholarship**
 - **National Encouragement Scholarship**
 - **Nominee for the Top Ten Outstanding Graduates** — selected among only 20 graduating students university-wide
 - **Outstanding Graduate of Henan Province** — *2 times*
